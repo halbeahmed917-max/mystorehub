@@ -4,7 +4,7 @@ import './globals.css'
 
 const cairo = Cairo({ subsets: ['arabic', 'latin'], variable: '--font-cairo', display: 'swap' })
 const tajawal = Tajawal({ subsets: ['arabic', 'latin'], weight: ['400', '500', '700', '800'], variable: '--font-tajawal', display: 'swap' })
-const almarai = Almarai({ subsets: ['arabic', 'latin'], weight: ['400', '700', '800'], variable: '--font-almarai', display: 'swap' })
+const almarai = Almarai({ subsets: ['arabic'], weight: ['400', '700', '800'], variable: '--font-almarai', display: 'swap' })
 
 export const metadata: Metadata = {
   title: 'MyStore Hub',
